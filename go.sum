@@ -1,0 +1,4 @@
+github.com/nagae-memooff/config v0.0.0-20210427094615-2d83eedb93b6 h1:N0+hm+AUdYNvOGm25KE5WiqMcSHuCw32f1lv2PeIfAE=
+github.com/nagae-memooff/config v0.0.0-20210427094615-2d83eedb93b6/go.mod h1:v3DNpnmlEodpuF2LIwweVIS9jq13ve5aLrShRGuMAX0=
+github.com/nagae-memooff/log4go v0.0.0-20261009022947-16dad11a5429 h1:j4J4VpHAX0MtWehtIZ6/1VDNLA/0Pd0p+TExu0nBp7E=
+github.com/nagae-memooff/log4go v0.0.0-20261009022947-16dad11a5429/go.mod h1:WUZ2xNbOfwijfTcOr828edbU8oqU0W3x7VrzhdkhzfU=
