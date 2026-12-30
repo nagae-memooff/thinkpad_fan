@@ -169,9 +169,15 @@ func set_mode(mode int) (n int, err error) {
 
 func read_temp() (temp int) {
 	for _, sensor := range sensors {
-		this_temp, err := strconv.Atoi(read_file(sensor, 5))
+		data, err := ioutil.ReadFile(sensor)
 		if err != nil {
-			Log.Error("读取温度信息失败！ 传感器路径： %s, 值: %s, err: %s", sensor, read_file(sensor, 5), err.Error())
+			Log.Error("读取温度信息失败！ 传感器路径： %s, err: %s", sensor, err.Error())
+			continue
+		}
+		value := strings.TrimSpace(string(data))
+		this_temp, err := strconv.Atoi(value)
+		if err != nil {
+			Log.Error("读取温度信息失败！ 传感器路径： %s, 值: %s, err: %s", sensor, value, err.Error())
 			continue
 		}
 
